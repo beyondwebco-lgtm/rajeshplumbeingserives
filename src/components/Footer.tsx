@@ -19,7 +19,7 @@ export function Footer() {
   const timingsAvailable = hasValidTimings();
 
   return (
-    <footer className="bg-[#051D37] pb-24 text-white lg:pb-0">
+    <footer className="bg-[#051D37] pb-[calc(6rem+env(safe-area-inset-bottom))] text-white lg:pb-0">
       <div className="mx-auto max-w-7xl px-4 pb-12 pt-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand Column */}

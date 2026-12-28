@@ -63,9 +63,11 @@ export interface ProcessStep {
 
 export interface GalleryItem {
   id: string;
+  type: "image" | "video";
   title: string;
   category: string;
-  image: string;
+  image?: string;
+  video?: string;
   imageAlt: string;
   note: string;
 }
@@ -469,79 +471,46 @@ export const siteConfig = {
     { name: "Nearby Hyderabad locations", primary: false },
   ],
 
-  // Representative Gallery (illustrative images — replace with actual project photos before labelling as completed work)
+  // Real Work Gallery (uploaded project photos & video)
   galleryItems: [
     {
-      id: "gallery-pipe-repair",
-      title: "Pipe Repair Work",
-      category: "Pipe Repair",
-      image: "/images/service-pipe-leakage.webp",
-      imageAlt:
-        "Illustrative photograph of pipe joint sealing and water leakage repair work",
-      note: "Representative service image",
-    },
-    {
-      id: "gallery-bathroom-plumbing",
-      title: "Bathroom Plumbing",
-      category: "Bathroom",
-      image: "/images/service-bathroom-plumbing.webp",
-      imageAlt:
-        "Illustrative photograph of modern bathroom shower and washbasin plumbing fittings",
-      note: "Representative service image",
-    },
-    {
-      id: "gallery-kitchen-sink",
-      title: "Kitchen Sink Installation",
-      category: "Kitchen",
-      image: "/images/service-kitchen-plumbing.webp",
-      imageAlt:
-        "Illustrative photograph of a modern stainless steel kitchen sink and faucet setup",
-      note: "Representative service image",
-    },
-    {
-      id: "gallery-sanitary-fittings",
-      title: "Sanitary Fittings",
-      category: "Sanitary",
-      image: "/images/service-toilet-repair.webp",
-      imageAlt:
-        "Illustrative photograph of clean modern ceramic sanitary toilet fittings",
-      note: "Representative service image",
-    },
-    {
-      id: "gallery-drain-cleaning",
-      title: "Drain Cleaning",
-      category: "Drainage",
-      image: "/images/service-drain-cleaning.webp",
-      imageAlt:
-        "Illustrative photograph of clearing a blocked residential kitchen sink drain",
-      note: "Representative service image",
-    },
-    {
-      id: "gallery-pipeline-installation",
-      title: "Water Pipeline Installation",
-      category: "Pipelines",
-      image: "/images/service-pipeline-installation.webp",
-      imageAlt:
-        "Illustrative photograph of newly mounted CPVC water supply pipelines and valves",
-      note: "Representative service image",
-    },
-    {
-      id: "gallery-plumbing-equipment",
-      title: "Plumbing Equipment",
-      category: "Equipment",
-      image: "/images/service-general-maintenance.webp",
-      imageAlt:
-        "Illustrative photograph of professional plumbing tools and brass connectors",
-      note: "Representative service image",
-    },
-    {
-      id: "gallery-water-tank",
-      title: "Water Tank Connections",
+      id: "gallery-water-filtration",
+      type: "image",
+      title: "Water Filtration & Tank Line",
       category: "Water Systems",
-      image: "/images/service-water-tank.webp",
+      image: "/images/gallery-water-filtration.webp",
       imageAlt:
-        "Illustrative photograph of rooftop overhead water tank inlet and outlet plumbing",
-      note: "Representative service image",
+        "Rooftop overhead water tank filtration unit, pressure gauge, and CPVC pipeline setup",
+      note: "Overhead tank filter & pipeline installation",
+    },
+    {
+      id: "gallery-undersink-drainage",
+      type: "image",
+      title: "Under-Sink Drainage Plumbing",
+      category: "Drainage",
+      image: "/images/gallery-undersink-drainage.webp",
+      imageAlt:
+        "Double-bowl kitchen sink under-counter P-trap PVC drainage pipes and water supply connections",
+      note: "Double-bowl waste pipe & angle valve setup",
+    },
+    {
+      id: "gallery-kitchen-sink-install",
+      type: "image",
+      title: "Kitchen Sink & Faucet Setup",
+      category: "Kitchen",
+      image: "/images/gallery-kitchen-sink-install.webp",
+      imageAlt:
+        "Installed dark double-bowl kitchen sink with gooseneck faucet and complete under-sink plumbing",
+      note: "Sink basin, mixer tap & drain fitting",
+    },
+    {
+      id: "gallery-work-video",
+      type: "video",
+      title: "Plumbing Work Walkthrough",
+      category: "Site Video",
+      video: "/videos/gallery-work-video.mp4",
+      imageAlt: "Video walkthrough of plumbing installation work",
+      note: "On-site installation video",
     },
   ] as GalleryItem[],
 

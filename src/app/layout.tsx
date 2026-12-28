@@ -4,6 +4,8 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingActions } from "@/components/FloatingActions";
 import { StructuredData } from "@/components/StructuredData";
+import { MotionProvider } from "@/components/MotionProvider";
+import { ScrollProgress } from "@/components/ScrollProgress";
 import { hasValidSiteUrl, siteConfig } from "@/config/site";
 import "./globals.css";
 
@@ -88,12 +90,15 @@ export default function RootLayout({
           Skip to main content
         </a>
         <StructuredData />
-        <Header />
-        <main id="main-content" className="flex-1">
-          {children}
-        </main>
-        <Footer />
-        <FloatingActions />
+        <MotionProvider>
+          <ScrollProgress />
+          <Header />
+          <main id="main-content" className="flex-1">
+            {children}
+          </main>
+          <Footer />
+          <FloatingActions />
+        </MotionProvider>
       </body>
     </html>
   );

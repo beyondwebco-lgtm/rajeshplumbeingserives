@@ -14,7 +14,7 @@ export function Reveal({
   children,
   delay = 0,
   className = "",
-  y = 20,
+  y = 18,
 }: RevealProps) {
   const shouldReduceMotion = useReducedMotion();
 
@@ -26,9 +26,9 @@ export function Reveal({
     <motion.div
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
+      viewport={{ once: true, amount: "some" }}
       transition={{
-        duration: 0.55,
+        duration: 0.52,
         delay,
         ease: [0.22, 1, 0.36, 1],
       }}

@@ -216,7 +216,7 @@ export function EnquiryFormSection() {
                     onChange={(e) => handleChange("fullName", e.target.value)}
                     placeholder="Enter your full name"
                     aria-invalid={Boolean(errors.fullName)}
-                    className="mt-1.5 w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-sm text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20"
+                    className="mt-1.5 min-h-[48px] w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-base text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20 sm:text-sm"
                   />
                   {errors.fullName && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
@@ -244,7 +244,7 @@ export function EnquiryFormSection() {
                     onChange={(e) => handleChange("mobile", e.target.value)}
                     placeholder="e.g. 98765 43210"
                     aria-invalid={Boolean(errors.mobile)}
-                    className="mt-1.5 w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-sm text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20"
+                    className="mt-1.5 min-h-[48px] w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-base text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20 sm:text-sm"
                   />
                   {errors.mobile && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
@@ -270,7 +270,7 @@ export function EnquiryFormSection() {
                     value={form.service}
                     onChange={(e) => handleChange("service", e.target.value)}
                     aria-invalid={Boolean(errors.service)}
-                    className="mt-1.5 w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-sm text-[#0B2239] transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20"
+                    className="mt-1.5 min-h-[48px] w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-base text-[#0B2239] transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20 sm:text-sm"
                   >
                     <option value="">Choose a service...</option>
                     {siteConfig.services.map((service) => (
@@ -309,7 +309,7 @@ export function EnquiryFormSection() {
                       handleChange("preferredDate", e.target.value)
                     }
                     aria-invalid={Boolean(errors.preferredDate)}
-                    className="mt-1.5 w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-sm text-[#0B2239] transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20"
+                    className="mt-1.5 min-h-[48px] w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-base text-[#0B2239] transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20 sm:text-sm"
                   />
                   {errors.preferredDate && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
@@ -336,7 +336,7 @@ export function EnquiryFormSection() {
                     onChange={(e) => handleChange("location", e.target.value)}
                     placeholder="Area / apartment / landmark in Hyderabad"
                     aria-invalid={Boolean(errors.location)}
-                    className="mt-1.5 w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-sm text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20"
+                    className="mt-1.5 min-h-[48px] w-full rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-base text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20 sm:text-sm"
                   />
                   {errors.location && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
@@ -366,7 +366,7 @@ export function EnquiryFormSection() {
                     }
                     placeholder="Describe the leak, blockage, fitting or installation requirement..."
                     aria-invalid={Boolean(errors.description)}
-                    className="mt-1.5 w-full resize-y rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-sm text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20"
+                    className="mt-1.5 w-full resize-y rounded-xl border border-[#D4E4F0] bg-white px-4 py-3 text-base text-[#0B2239] placeholder:text-slate-400 transition-colors focus:border-[#007CC3] focus:outline-none focus:ring-2 focus:ring-[#007CC3]/20 sm:text-sm"
                   />
                   {errors.description && (
                     <p className="mt-1.5 flex items-center gap-1 text-xs font-medium text-red-600">
