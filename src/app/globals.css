@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand Palette */
+  --color-navy: #082B50;
+  --color-navy-dark: #051D37;
+  --color-navy-light: #103D6E;
+  --color-primary: #007CC3;
+  --color-primary-dark: #00629B;
+  --color-aqua: #00B5DF;
+  --color-aqua-soft: #E0F5FB;
+  --color-surface: #F2F8FC;
+  --color-surface-alt: #E8F2F9;
+
+  /* Neutrals */
+  --color-ink: #0B2239;
+  --color-muted: #4A6075;
+  --color-line: #D4E4F0;
+
+  /* Typography */
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #007CC3;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle water-inspired radial surface accents */
+.water-dot-pattern {
+  background-image: radial-gradient(rgba(0, 124, 195, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.water-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
