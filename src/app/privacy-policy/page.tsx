@@ -53,8 +53,7 @@ export default function PrivacyPolicyPage() {
                 issue description), this website does not transmit or store that
                 data in any database or backend server. Instead, the information
                 is formatted in your browser so you can choose to send it
-                directly via WhatsApp once the business WhatsApp number is
-                active.
+                directly via WhatsApp when you submit the form.
               </p>
             </section>
 

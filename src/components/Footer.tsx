@@ -142,7 +142,9 @@ export function Footer() {
                 />
                 {whatsappAvailable ? (
                   <a
-                    href={getWhatsAppUrl()}
+                    href={getWhatsAppUrl(
+                      `Hello ${siteConfig.businessName}, I would like to enquire about plumbing services.`
+                    )}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="transition-colors hover:text-white"

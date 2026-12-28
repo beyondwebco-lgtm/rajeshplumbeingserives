@@ -1,6 +1,7 @@
 import {
   Clock,
   ExternalLink,
+  Mail,
   MapPin,
   MessageCircle,
   Navigation,
@@ -10,6 +11,7 @@ import { Reveal } from "@/components/Reveal";
 import {
   getTelHref,
   getWhatsAppUrl,
+  hasValidEmail,
   hasValidPhone,
   hasValidTimings,
   hasValidWhatsApp,
@@ -19,6 +21,7 @@ import {
 export function ContactSection() {
   const phoneAvailable = hasValidPhone();
   const whatsappAvailable = hasValidWhatsApp();
+  const emailAvailable = hasValidEmail();
   const timingsAvailable = hasValidTimings();
 
   return (
@@ -109,7 +112,9 @@ export function ContactSection() {
                       <dd className="mt-1 font-medium text-[#082B50]">
                         {whatsappAvailable ? (
                           <a
-                            href={getWhatsAppUrl()}
+                            href={getWhatsAppUrl(
+                              `Hello ${siteConfig.businessName}, I would like to enquire about plumbing services.`
+                            )}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-[#007CC3] hover:underline"
@@ -120,6 +125,31 @@ export function ContactSection() {
                         ) : (
                           <span className="text-[#4A6075]">
                             {siteConfig.contact.placeholders.whatsapp}
+                          </span>
+                        )}
+                      </dd>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3.5">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#007CC3] shadow-sm ring-1 ring-[#D4E4F0]">
+                      <Mail className="h-5 w-5" aria-hidden="true" />
+                    </span>
+                    <div className="min-w-0">
+                      <dt className="font-heading text-xs font-bold uppercase tracking-wider text-[#4A6075]">
+                        Email
+                      </dt>
+                      <dd className="mt-1 break-all font-medium text-[#082B50]">
+                        {emailAvailable ? (
+                          <a
+                            href={`mailto:${siteConfig.contact.email}`}
+                            className="text-[#007CC3] hover:underline"
+                          >
+                            {siteConfig.contact.email}
+                          </a>
+                        ) : (
+                          <span className="text-[#4A6075]">
+                            {siteConfig.contact.placeholders.email}
                           </span>
                         )}
                       </dd>

@@ -124,13 +124,13 @@ export const siteConfig = {
       "https://maps.google.com/maps?q=17.4985613,78.3643297&z=16&output=embed",
   },
 
-  // Contact Details — leave empty until confirmed by the business owner
+  // Contact Details
   contact: {
-    phoneDisplay: "", // e.g. "+91 98765 43210"
-    phoneHref: "", // e.g. "+919876543210"
-    whatsappNumber: "", // Digits with country code, no "+" or spaces, e.g. "919876543210"
-    whatsappDisplay: "", // e.g. "+91 98765 43210"
-    email: "", // e.g. "hello@example.com"
+    phoneDisplay: "+91 832 854 3020",
+    phoneHref: "+918328543020",
+    whatsappNumber: "918328543020",
+    whatsappDisplay: "+91 832 854 3020",
+    email: "rajeshplumbingservices01@gmail.com",
     timings: "", // e.g. "Mon–Sun, 8:00 AM – 8:00 PM"
     placeholders: {
       phone: "To be provided",
@@ -385,7 +385,7 @@ export const siteConfig = {
       id: "convenient-enquiries",
       title: "Convenient Service Enquiries",
       description:
-        "Reach out easily through our structured enquiry form, phone call or WhatsApp once live contact details are updated.",
+        "Reach out easily through our structured enquiry form, phone call, email or direct WhatsApp chat.",
       icon: "MessageSquare",
     },
     {
@@ -532,7 +532,7 @@ export const siteConfig = {
       id: "faq-whatsapp",
       question: "Can I book a plumber through WhatsApp?",
       answer:
-        "Once the official business WhatsApp number is configured on this website, you will be able to fill out the service enquiry form and send all your issue details directly over WhatsApp in one click.",
+        "Yes! Simply fill out the service enquiry form with your plumbing issue, location and preferred date, then click 'Send Enquiry on WhatsApp' to send all details directly to Rajesh Plumbing Services in one click.",
     },
     {
       id: "faq-leaking-pipes",
