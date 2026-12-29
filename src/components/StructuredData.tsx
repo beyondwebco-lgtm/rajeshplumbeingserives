@@ -61,7 +61,11 @@ export function StructuredData() {
   }
 
   if (hasValidTimings()) {
-    schema.openingHours = siteConfig.contact.timings;
+    schema.openingHoursSpecification = {
+      "@type": "OpeningHoursSpecification",
+      opens: "08:00",
+      closes: "19:00",
+    };
   }
 
   const sameAs = Object.values(siteConfig.social).filter((url) =>

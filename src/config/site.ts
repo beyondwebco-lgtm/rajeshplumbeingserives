@@ -131,7 +131,7 @@ export const siteConfig = {
     whatsappNumber: "918328543020",
     whatsappDisplay: "+91 832 854 3020",
     email: "rajeshplumbingservices01@gmail.com",
-    timings: "", // e.g. "Mon–Sun, 8:00 AM – 8:00 PM"
+    timings: "8:00 AM – 7:00 PM",
     placeholders: {
       phone: "To be provided",
       whatsapp: "To be provided",
